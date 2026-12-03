@@ -1,0 +1,16 @@
+*.class
+*.jar
+*.log
+target/
+build/
+out/
+dist/
+nbproject/private/
+nbbuild/
+nbdist/
+.nb-gradle/
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
